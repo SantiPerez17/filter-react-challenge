@@ -1,0 +1,28 @@
+.myinfo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background-color: #f4f4f8;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.myinfo--loading {
+  color: #888;
+}
+
+.myinfo--error {
+  color: red;
+  background-color: #fdecea;
+}
+
+.myinfo-name {
+  font-weight: 600;
+}
+
+.myinfo-email {
+  color: #666;
+}

@@ -1,0 +1,81 @@
+.jobcard {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin: 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.jobcard--error {
+  border-color: red;
+  box-shadow: 0 0 0 2px rgba(192, 57, 43, 0.1);
+}
+
+.jobcard-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  flex: 1;
+  margin: 0;
+}
+
+.jobcard-input {
+  flex: 2;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.jobcard-input:focus {
+  border-color: #1a1a2e;
+  box-shadow: 0 0 0 2px rgba(26, 26, 46, 0.1);
+}
+
+.jobcard-input--error {
+  border-color: red;
+}
+
+.jobcard-input--error:focus {
+  border-color: red;
+  box-shadow: 0 0 0 2px rgba(192, 57, 43, 0.1);
+}
+
+.jobcard-input:disabled {
+  background-color: #f4f4f8;
+  cursor: not-allowed;
+}
+
+.jobcard-btn {
+  padding: 0.5rem 1.25rem;
+  background-color: #1a1a2e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.jobcard-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.jobcard-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.jobcard-success {
+  color: #27ae60;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
